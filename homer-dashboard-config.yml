@@ -115,8 +115,8 @@ services:
         tag: "app"
         url: "https://nutritrace.home.browen/"
         target: "_blank" # optional html a tag target attribute
-      - name: "Watchlist"
-        icon: "fa-solid fa-clapperboard"
+      - name: "Anime Watchlist"
+        logo: "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png"
         subtitle: "Drag-to-prioritize Show Queue"
         tag: "app"
         url: "http://192.168.50.227:8080/"
