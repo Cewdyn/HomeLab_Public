@@ -115,6 +115,12 @@ services:
         tag: "app"
         url: "https://nutritrace.home.browen/"
         target: "_blank" # optional html a tag target attribute
+      - name: "Watchlist"
+        icon: "fa-solid fa-clapperboard"
+        subtitle: "Drag-to-prioritize Show Queue"
+        tag: "app"
+        url: "https://watchlist.home.browen/"
+        target: "_blank" # optional html a tag target attribute
       - name: "RomM"
         logo: "https://raw.githubusercontent.com/homarr-labs/dashboard-icons/c8c619e76a3969a9a5348c1bb84dc33c8380d93c/png/romm.png"
         subtitle: "Emulation"
